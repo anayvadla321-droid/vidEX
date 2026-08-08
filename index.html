@@ -1,0 +1,121 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids Video AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🎬 Kids Video AI</div>
+        <div class="tagline">Create fun animated stories with AI</div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <h1>Make Your Own<br><span>Kids Videos</span></h1>
+
+            <p>
+                Describe a story and let AI turn it into
+                an original animated children's video.
+            </p>
+
+            <div class="creator">
+
+                <label for="prompt">What should the video be about?</label>
+
+                <textarea
+                    id="prompt"
+                    placeholder="Example: A little bear learns how to share his toys with his friends."
+                ></textarea>
+
+                <div class="options">
+
+                    <div>
+                        <label for="length">Video Length</label>
+
+                        <select id="length">
+                            <option value="60">1 minute</option>
+                            <option value="120">2 minutes</option>
+                            <option value="180" selected>3 minutes</option>
+                            <option value="300">5 minutes</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="style">Animation Style</label>
+
+                        <select id="style">
+                            <option value="cartoon">Colorful Cartoon</option>
+                            <option value="3d">3D Cartoon</option>
+                            <option value="storybook">Storybook</option>
+                            <option value="animals">Cute Animals</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <button id="createButton" onclick="createVideo()">
+                    ✨ Create Video
+                </button>
+
+                <div id="status" class="status"></div>
+
+            </div>
+        </section>
+
+
+        <section class="features">
+
+            <div class="feature">
+                <div class="icon">📝</div>
+                <h3>AI Stories</h3>
+                <p>Turn your idea into a simple children's story.</p>
+            </div>
+
+            <div class="feature">
+                <div class="icon">🎬</div>
+                <h3>Animated Scenes</h3>
+                <p>Break the story into fun animated scenes.</p>
+            </div>
+
+            <div class="feature">
+                <div class="icon">🎙️</div>
+                <h3>Voice & Music</h3>
+                <p>Add narration, music and sound effects.</p>
+            </div>
+
+        </section>
+
+
+        <section id="result" class="result hidden">
+
+            <h2>Your Video</h2>
+
+            <div class="video-container">
+                <video id="videoPlayer" controls></video>
+            </div>
+
+            <a id="downloadButton" class="download" download>
+                ⬇️ Download Video
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>Kids Video AI • Create original stories with AI</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+```
